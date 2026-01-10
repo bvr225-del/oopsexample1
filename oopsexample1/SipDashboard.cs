@@ -86,6 +86,42 @@ namespace oopsexample1
          //void method doesn't return any value.(inside void method we are writing logic as per requirment just for exceution purpose.
          //except void remaing all datatypes must be return the value in a method.
 
+        /*method synatx:
+         * qualifier   is optional(qualifier means static or non static)
+         *accessmofifier qualifier returntype methodname(arguments or parameters)
+{
+         //method logic or functionality
+
+       }
+        */
+        public int AddingTwoNumbers(int number1, int number2)
+        {//if method return type is int .we need to return int value only
+            int result = number1 + number2;//here logic calucalting the numbers..
+            return result;
+        }
+        public double AddingDecimalvalues(double number1, double number2)
+        {//if method return type is double.we need to return double value only.
+            double result1 = number1 + number2;
+            return result1;
+        }
+        public string caluclateFullname(string firstname, string lastname)//parametrized string return typemethod
+        {//if method return type is string we need to return string value only.
+            string fullname = firstname + lastname;
+            return fullname;
+        }
+        //accessmodifier returntype methodname(paramertes)
+        public bool IsValideData(int a, int b)//bool will store either true or false.this is used for condition checking purpose used.
+        {//if method return type is bool we need to return bool value only(true or false)
+            if (a > b)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
 
         public void excutesiplogic()//void method doesn't return any value.
         {
